@@ -35,6 +35,11 @@
 
 		<mongodb-driver.version>5.9.0</mongodb-driver.version>
 		<morphia.version>2.5.0</morphia.version>
+
+		<jackson.version>2.20.0</jackson.version>
+		<guava.version>33.7.2-jre</guava.version>
+		<!-- the failureaccess version guava ${guava.version} itself declares -->
+		<failureaccess.version>1.0.3</failureaccess.version>
 	</properties>
 
 	<modules>
@@ -243,6 +248,26 @@
 				<groupId>org.quartz-scheduler</groupId>
 				<artifactId>quartz</artifactId>
 				<version>2.3.2</version>
+			</dependency>
+			<!-- Manages all com.fasterxml.jackson.* artifacts (core, annotations, databind, ...) to one version,
+			     so transitive pulls (ano-util, pubsub, ...) can no longer mix jackson minor versions -->
+			<dependency>
+				<groupId>com.fasterxml.jackson</groupId>
+				<artifactId>jackson-bom</artifactId>
+				<version>${jackson.version}</version>
+				<type>pom</type>
+				<scope>import</scope>
+			</dependency>
+			<dependency>
+				<groupId>com.google.guava</groupId>
+				<artifactId>guava</artifactId>
+				<version>${guava.version}</version>
+			</dependency>
+			<!-- google-cloud-pubsub declares an older failureaccess directly, which would otherwise win over guava's own -->
+			<dependency>
+				<groupId>com.google.guava</groupId>
+				<artifactId>failureaccess</artifactId>
+				<version>${failureaccess.version}</version>
 			</dependency>
 		</dependencies>
 	</dependencyManagement>
