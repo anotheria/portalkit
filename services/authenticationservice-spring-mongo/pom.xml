@@ -12,7 +12,6 @@
     <description>Services: Authentication Service</description>
 
     <properties>
-        <spring-version>6.1.20</spring-version>
     </properties>
 
     <dependencies>
@@ -36,7 +35,6 @@
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-context</artifactId>
-            <version>${spring-version}</version>
         </dependency>
 
         <dependency>
@@ -49,20 +47,17 @@
         <dependency>
             <groupId>org.springframework.data</groupId>
             <artifactId>spring-data-mongodb</artifactId>
-            <version>4.2.3</version>
         </dependency>
 
         <!-- Optional: Transaktionen, wenn du @Transactional nutzt -->
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-tx</artifactId>
-            <version>${spring-version}</version>
         </dependency>
         <!-- benutze die gleiche Version wie dein spring-context -->
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-test</artifactId>
-            <version>${spring-version}</version>
             <scope>test</scope>
         </dependency>
         <dependency>
@@ -87,7 +82,6 @@
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>
-            <version>3.3.4</version>
             <scope>test</scope>
         </dependency>
         <dependency>

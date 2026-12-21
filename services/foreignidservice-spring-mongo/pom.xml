@@ -12,7 +12,6 @@
     <description>Services: ForeignId Service. This service is used to store references to another internet services like g+, fb, twitter etc, and to connect accounts to foreign services.</description>
 
     <properties>
-        <spring-version>6.1.20</spring-version>
     </properties>
 
     <dependencies>
@@ -35,7 +34,6 @@
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-context</artifactId>
-            <version>${spring-version}</version>
         </dependency>
         <dependency>
             <groupId>junit</groupId>
@@ -46,17 +44,14 @@
         <dependency>
             <groupId>org.springframework.data</groupId>
             <artifactId>spring-data-mongodb</artifactId>
-            <version>4.2.3</version>
         </dependency>
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-tx</artifactId>
-            <version>${spring-version}</version>
         </dependency>
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-test</artifactId>
-            <version>${spring-version}</version>
             <scope>test</scope>
         </dependency>
         <dependency>
@@ -80,7 +75,6 @@
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>
-            <version>3.3.4</version>
             <scope>test</scope>
         </dependency>
         <dependency>
